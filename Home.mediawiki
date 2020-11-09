@@ -9,3 +9,4 @@ camisetas_bandas.csv: contiene los set de datos de resultado del py WebScrapping
 catalogo_full.csv: contiene los set de datos de resultado del py ToxicWebScrapping.py
 
 *.png: imagenes descargadas del py WebScrapping
+
